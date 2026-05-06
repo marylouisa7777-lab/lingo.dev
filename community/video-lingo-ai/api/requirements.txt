@@ -29,7 +29,7 @@ nanoid==2.0.0
 numpy==2.2.6
 onnxruntime==1.23.2
 packaging==26.0
-pip==22.0.2
+pip==26.1
 protobuf==6.33.4
 pydantic==2.12.5
 pydantic-core==2.41.5
